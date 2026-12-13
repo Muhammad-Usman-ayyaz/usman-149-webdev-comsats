@@ -19,30 +19,32 @@ const placeOrder = () => {
   `;
 };
 
+const getFields = () => [
+  {
+    id: "name",
+    pattern: /^[A-Za-z ]{3,}$/,
+    message: "Enter at least 3 letters. Only letters and spaces.",
+  },
+  {
+    id: "email",
+    pattern: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+    message: "Enter a valid email, like name@example.com.",
+  },
+  {
+    id: "phone",
+    pattern: /^03\d{2}-\d{7}$/,
+    message: "Use the format 03XX-XXXXXXX.",
+  },
+  {
+    id: "address",
+    pattern: /^.{10,}$/,
+    message: "Enter at least 10 characters.",
+  },
+];
+
 const listenForCheckout = () => {
   const form = document.querySelector("#checkout-form");
-  const fields = [
-    {
-      id: "name",
-      pattern: /^[A-Za-z ]{3,}$/,
-      message: "Enter at least 3 letters. Only letters and spaces.",
-    },
-    {
-      id: "email",
-      pattern: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
-      message: "Enter a valid email, like name@example.com.",
-    },
-    {
-      id: "phone",
-      pattern: /^03\d{2}-\d{7}$/,
-      message: "Use the format 03XX-XXXXXXX.",
-    },
-    {
-      id: "address",
-      pattern: /^.{10,}$/,
-      message: "Enter at least 10 characters.",
-    },
-  ];
+  const fields = getFields();
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();

@@ -1,5 +1,5 @@
 const getCartItems = (products) => getCart().map((cartItem) => {
-  const product = products.find((product) => product.id === cartItem.id);
+  const product = products.find((item) => item.id === cartItem.id);
   return { ...product, qty: cartItem.qty };
 });
 
