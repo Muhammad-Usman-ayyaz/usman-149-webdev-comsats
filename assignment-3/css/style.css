@@ -1,3 +1,4 @@
+/* base */
 * {
   margin: 0;
   padding: 0;
@@ -13,9 +14,39 @@ a {
   text-decoration: none;
 }
 
+.page {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
 
+.page h2 {
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: block;
+  margin-top: auto;
+  padding: 10px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn:hover {
+  background-color: #707072;
+  color: #fff;
+}
+
+/* header and navbar */
 header {
   border-bottom: 1px solid #ddd;
+}
+
+.navbar .container {
+  flex-wrap: wrap;
 }
 
 .logo {
@@ -38,13 +69,6 @@ header {
 
 .cart {
   font-size: 1.6rem;
-}
-
-.navbar .container {
-  flex-wrap: wrap;
-}
-
-.cart {
   order: 1;
   margin-left: auto;
 }
@@ -73,16 +97,7 @@ header {
   display: flex;
 }
 
-.page {
-  padding-top: 24px;
-  padding-bottom: 24px;
-}
-
-.page h2 {
-  margin-bottom: 24px;
-}
-
-/* card */
+/* product grid and cards */
 .box {
   display: flex;
   flex-direction: column;
@@ -111,21 +126,22 @@ header {
   margin: 0 0 10px;
 }
 
-.btn {
+/* product page */
+.pic {
   display: block;
-  margin-top: auto;
-  padding: 10px;
-  background-color: #111;
-  color: #fff;
-  border: none;
-  border-radius: 30px;
-  cursor: pointer;
   width: 100%;
+  background-color: #f5f5f5;
 }
 
-.btn:hover {
-  background-color: #707072;
-  color: #fff;
+.price.big {
+  font-size: 1.5rem;
+}
+
+.qty {
+  display: block;
+  width: 70px;
+  padding: 6px;
+  margin: 0 0 16px;
 }
 
 /* footer */
@@ -177,42 +193,18 @@ header {
     width: auto;
   }
 
-  .cart {
-    order: 0;
+  .logo {
+    flex: 1;
+    font-size: 2.2rem;
   }
 
-  .logo,
   .cart {
     flex: 1;
-  }
-
-  .cart {
+    order: 0;
     text-align: right;
-  }
-
-  .logo {
-    font-size: 2.2rem;
   }
 
   .footer {
     padding: 40px 0 30px;
   }
-}
-
-/* product page */
-.pic {
-  display: block;
-  width: 100%;
-  background-color: #f5f5f5;
-}
-
-.price.big {
-  font-size: 1.5rem;
-}
-
-.qty {
-  display: block;
-  width: 70px;
-  padding: 6px;
-  margin: 0 0 16px;
 }
