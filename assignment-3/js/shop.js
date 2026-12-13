@@ -6,7 +6,7 @@ const createCard = (product) => `
       </a>
       <div class="info">
         <h3 class="title">${product.name}</h3>
-        <p class="price">$${product.price}</p>
+        <p class="price">${formatPrice(product.price)}</p>
         <button class="btn" data-id="${product.id}">Add to Cart</button>
       </div>
     </div>
@@ -28,4 +28,16 @@ const showProducts = async () => {
   }
 };
 
+const listenForAddToCart = () => {
+  const grid = document.querySelector("#product-grid");
+
+  grid.addEventListener("click", (event) => {
+    if (event.target.classList.contains("btn")) {
+      addToCart(Number(event.target.dataset.id), 1);
+      updateBadge();
+    }
+  });
+};
+
+listenForAddToCart();
 showProducts();
