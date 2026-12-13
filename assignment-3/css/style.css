@@ -227,6 +227,33 @@ header {
   text-align: right;
 }
 
+/* checkout form */
+.checkout-form {
+  max-width: 480px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+.field input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.field input.input-error {
+  border-color: #d30005;
+}
+
+.error-message {
+  min-height: 24px;
+  color: #d30005;
+  font-size: 0.85rem;
+}
+
 /* footer */
 .footer {
   background-color: #111;
