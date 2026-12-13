@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Max 90",
+    "subtitle": "Men's Shoes",
+    "price": 130,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Air+Max+90",
+    "tag": "Best Seller"
+  },
+  {
+    "id": 2,
+    "name": "Nike Air Force 1",
+    "subtitle": "Men's Shoes",
+    "price": 115,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Air+Force+1",
+    "tag": "Best Seller"
+  },
+  {
+    "id": 3,
+    "name": "Nike Pegasus 41",
+    "subtitle": "Men's Shoes",
+    "price": 140,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Pegasus+41",
+    "tag": "Just In"
+  },
+  {
+    "id": 4,
+    "name": "Nike Dunk Low",
+    "subtitle": "Men's Shoes",
+    "price": 120,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Dunk+Low",
+    "tag": ""
+  },
+  {
+    "id": 5,
+    "name": "Nike Vomero 17",
+    "subtitle": "Men's Shoes",
+    "price": 160,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Vomero+17",
+    "tag": "Just In"
+  },
+  {
+    "id": 6,
+    "name": "Nike Blazer Mid '77",
+    "subtitle": "Men's Shoes",
+    "price": 105,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Blazer+Mid",
+    "tag": ""
+  },
+  {
+    "id": 7,
+    "name": "Nike Invincible 3",
+    "subtitle": "Men's Shoes",
+    "price": 180,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Invincible+3",
+    "tag": ""
+  },
+  {
+    "id": 8,
+    "name": "Air Jordan 1 Low",
+    "subtitle": "Men's Shoes",
+    "price": 125,
+    "image": "https://placehold.co/400x400/f5f5f5/111?text=Air+Jordan+1",
+    "tag": "Best Seller"
+  }
+]
