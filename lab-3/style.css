@@ -1,0 +1,99 @@
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+/* Stepper */
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+button {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: default;
+}
+
+#qty {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Inputs */
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font: inherit;
+}
+
+input.ok {
+  border-color: #1a7f37;
+}
+
+input.bad {
+  border-color: #d30005;
+}
+
+/* Email message */
+.message {
+  min-height: 24px;
+}
+
+.message.ok {
+  color: #1a7f37;
+}
+
+.message.bad {
+  color: #d30005;
+}
+
+/* Search results */
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+input.ok:focus {
+  outline-color: #1a7f37;
+}
+
+input.bad:focus {
+  outline-color: #d30005;
+}
