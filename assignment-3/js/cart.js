@@ -21,6 +21,14 @@ const cartCount = () => getCart().reduce((total, item) => total + item.qty, 0);
 
 const formatPrice = (price) => `$${price}`;
 
+const loadProducts = async () => {
+  const response = await fetch("products.json");
+  if (!response.ok) {
+    throw new Error("products.json was not found");
+  }
+  return response.json();
+};
+
 const updateBadge = () => {
   document.querySelector("#cart-count").textContent = cartCount();
 };
