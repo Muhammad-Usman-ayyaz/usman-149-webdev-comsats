@@ -5,7 +5,8 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.5;
   color: #111;
 }
 
@@ -14,23 +15,73 @@ a {
   text-decoration: none;
 }
 
+.top-bar {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 8px 0;
+  margin: 0;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 300px;
+  padding: 24px 16px;
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../images/hero.jpg") center/cover #111;
+  color: #fff;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.hero p {
+  margin: 0;
+}
+
+.hero-button {
+  padding: 10px 28px;
+  background-color: #fff;
+  color: #111;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.hero-button:hover {
+  background-color: #e5e5e5;
+  color: #111;
+}
+
 .page {
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding-top: 40px;
+  padding-bottom: 40px;
 }
 
 .page h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
   margin-bottom: 24px;
 }
 
 .btn {
   display: block;
   margin-top: auto;
-  padding: 10px;
+  padding: 12px;
   background-color: #111;
   color: #fff;
   border: none;
   border-radius: 30px;
+  font-weight: 700;
   cursor: pointer;
   width: 100%;
 }
@@ -142,23 +193,31 @@ header {
   display: flex;
   flex-direction: column;
   height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
 }
 
+.box:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
 
 .info {
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 10px 0;
+  padding: 12px;
 }
 
 .title {
   font-size: 1rem;
+  font-weight: 700;
   margin: 0 0 4px;
 }
 
 .price {
-  margin: 0 0 10px;
+  color: #707072;
+  margin: 0 0 12px;
 }
 
 /* product page */
@@ -303,6 +362,13 @@ header {
 
 .footer a:hover {
   color: #fff;
+}
+
+.disclaimer {
+  color: #9e9ea0;
+  text-align: center;
+  font-size: 0.75rem;
+  margin: 8px 0 0;
 }
 
 .copy {
