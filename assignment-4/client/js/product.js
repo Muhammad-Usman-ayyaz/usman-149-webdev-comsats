@@ -4,7 +4,7 @@ const fillProduct = (product) => {
   document.querySelector(".price").textContent = formatPrice(product.price);
 
   const picture = document.querySelector(".pic");
-  picture.src = product.image.replace("400x400", "800x800");
+  picture.src = product.image;
   picture.alt = product.name;
 };
 
